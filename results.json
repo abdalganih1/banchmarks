@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created": "2026-05-21",
+    "lastUpdated": "",
+    "author": "Abdalgani"
+  },
+  "models": [
+    { "id": "mimo", "name": "MiMo-V2-Pro", "provider": "Xiaomi", "tier": "B" },
+    { "id": "deepseek-v4-pro", "name": "DeepSeek V4 Pro", "provider": "DeepSeek", "tier": "A" },
+    { "id": "kimi-k2.6", "name": "Kimi K2.6", "provider": "Moonshot", "tier": "A" },
+    { "id": "glm-5.1", "name": "GLM-5.1", "provider": "Zhipu AI", "tier": "A" },
+    { "id": "qwen3-coder", "name": "Qwen 3.6 Coder", "provider": "Alibaba", "tier": "B+" },
+    { "id": "gpt-5.5", "name": "GPT-5.5", "provider": "OpenAI", "tier": "S" },
+    { "id": "gemini-3-pro", "name": "Gemini 3 Pro", "provider": "Google", "tier": "S" },
+    { "id": "grok-4.3", "name": "Grok 4.3", "provider": "xAI", "tier": "A" },
+    { "id": "devstral-small-2", "name": "Devstral Small 2", "provider": "Mistral", "tier": "B+" },
+    { "id": "claude-opus-4", "name": "Claude Opus 4", "provider": "Anthropic", "tier": "S" },
+    { "id": "claude-sonnet-4", "name": "Claude Sonnet 4", "provider": "Anthropic", "tier": "A" }
+  ],
+  "categories": [
+    { "id": "01", "name": "Laravel + Blade", "benchmarks": ["01", "02"] },
+    { "id": "02", "name": "Laravel API + Frontend", "benchmarks": ["03", "04"] },
+    { "id": "03", "name": "External API", "benchmarks": ["05", "06", "07"] },
+    { "id": "04", "name": "Pure Frontend", "benchmarks": ["08", "09"] },
+    { "id": "05", "name": "Framework Frontend", "benchmarks": ["10", "11"] },
+    { "id": "06", "name": "Design", "benchmarks": ["12", "13"] },
+    { "id": "07", "name": "SVG", "benchmarks": ["14", "15"] },
+    { "id": "08", "name": "Three.js 3D", "benchmarks": ["16", "17"] }
+  ],
+  "benchmarks": [
+    { "id": "01", "name": "Blog Dashboard", "category": "01", "difficulty": "medium" },
+    { "id": "02", "name": "Session Cart Store", "category": "01", "difficulty": "medium" },
+    { "id": "03", "name": "Task Manager (React)", "category": "02", "difficulty": "hard" },
+    { "id": "04", "name": "Nested Comments (Vue)", "category": "02", "difficulty": "hard" },
+    { "id": "05", "name": "Movie Explorer (TMDb)", "category": "03", "difficulty": "medium" },
+    { "id": "06", "name": "Weather Dashboard", "category": "03", "difficulty": "easy" },
+    { "id": "07", "name": "NASA APOD Explorer", "category": "03", "difficulty": "easy" },
+    { "id": "08", "name": "Markdown Editor", "category": "04", "difficulty": "easy" },
+    { "id": "09", "name": "Quiz Game", "category": "04", "difficulty": "easy" },
+    { "id": "10", "name": "Analytics Dashboard (React)", "category": "05", "difficulty": "hard" },
+    { "id": "11", "name": "Fashion Store (Vue)", "category": "05", "difficulty": "medium" },
+    { "id": "12", "name": "Cloud Landing Page", "category": "06", "difficulty": "medium" },
+    { "id": "13", "name": "Developer Portfolio", "category": "06", "difficulty": "easy" },
+    { "id": "14", "name": "SVG Infographic", "category": "07", "difficulty": "hard" },
+    { "id": "15", "name": "SVG Shape Generator", "category": "07", "difficulty": "medium" },
+    { "id": "16", "name": "3D Earth Globe", "category": "08", "difficulty": "hard" },
+    { "id": "17", "name": "3D Geometry Museum", "category": "08", "difficulty": "hard" }
+  ],
+  "criteria": [
+    { "id": "functionality", "name": "Functionality", "weight": 0.40 },
+    { "id": "codeQuality", "name": "Code Quality", "weight": 0.20 },
+    { "id": "uiDesign", "name": "UI / Design", "weight": 0.15 },
+    { "id": "apiHandling", "name": "API Handling", "weight": 0.10 },
+    { "id": "completeness", "name": "Completeness", "weight": 0.15 }
+  ],
+  "scores": {}
+}

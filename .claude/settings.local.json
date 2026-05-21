@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\Abdalgani\\\\Desktop\\\\banchmarks\" -Recurse | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\"C:\\\\Users\\\\Abdalgani\\\\Desktop\\\\banchmarks\\\\\", \"\"\\) })"
+    ]
+  }
+}
